@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: z8S/JMhkFXDrLhPqLXRq9g
-! Version: 202612030302
+! Checksum: LC9kruxzqir/uqQ15cR52w
+! Version: 202612050302
 ! Title: Fanboy's Social Blocking List
-! Last modified: 03 Dec 2026 03:02 UTC
+! Last modified: 05 Dec 2026 03:02 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://easylist.to/
 ! License: http://creativecommons.org/licenses/by/3.0/
@@ -11550,6 +11550,7 @@ lifestyleasia.com##.pre-footer_instagram
 coywolf.com##.preferred
 gsmarena.com,ign.com,torquenews.com##.preferred-source
 cnet.com##.preferred-source-button
+supercarblondie.com##.preferred-source-card
 pcgamesn.com##.preferred-sources-button-container
 business-standard.com##.prefsourcebtn
 dailymail.co.uk##.prevNextWrapper-1Vg7e
@@ -12120,6 +12121,8 @@ natlawreview.com##.view-footer
 ndtv.com##.vj_copy-i
 motorsport.tv##.vjs-icons-bar
 dailymail.co.uk##.vjs-social-controls
+vectorwire.ai##.vw-footer-socials
+vectorwire.ai##.vw-shareinline
 amgreatness.com##.w-full.mb-10
 military.com,polygon.com##.w-google-addus-btn
 androidpolice.com,babygaga.com,backyardboss.net,carbuzz.com,cbr.com,collider.com,dualshockers.com,footballfancast.com,footballleagueworld.co.uk,gamerant.com,givemesport.com,hardcoregamer.com,hotcars.com,howtogeek.com,makeuseof.com,moms.com,movieweb.com,pocket-lint.com,pocketnow.com,screenrant.com,simpleflying.com,thegamer.com,therichest.com,thesportster.com,thethings.com,thetravel.com,topspeed.com,xda-developers.com##.w-google-addus-btn--article-header-variants
