@@ -1,8 +1,8 @@
 [Adblock Plus 1.1]
-! Checksum: 8RSKcW8mFxhAQJtMwH3RZw
-! Version: 202612050302
+! Checksum: 2gHm2z/+tTqM0+T2jE60lg
+! Version: 202612070302
 ! Title: EasyList Italy
-! Last modified: 05 Dec 2026 03:02 UTC
+! Last modified: 07 Dec 2026 03:02 UTC
 ! Expires: 1 days (frequenza di aggiornamento)
 ! Homepage: https://easylist.to/
 ! Licenza: https://easylist.to/pages/licence.html
