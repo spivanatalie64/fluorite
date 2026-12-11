@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: hF4CZNkhEC77qnk+wNhZPQ
-! Version: 202612090302
+! Checksum: +bOm17w9tYXBn5hWsmSH8g
+! Version: 202612110302
 ! Title: EasyList Czech and Slovak
-! Last modified: 09 Dec 2026 03:02 UTC
+! Last modified: 11 Dec 2026 03:02 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://adblock.sk/
 !
@@ -108,6 +108,7 @@ kurzy.cz#$#abort-on-property-write s_back
 ||stat.novinky.cz^
 ||stat.super.cz^
 ||stobklub.cz/images/banners/maintop.jpg
+||s.fin.cz/l/adv_async_consent*.js
 titulky.com/mybanal/
 ||tracker.cncenter.cz^
 ||uschovna.cz/branding
@@ -662,6 +663,7 @@ zoznam.sk##a[href^="https://boxu.sk"]
 ! ---------- ABP Extended filters ---------- !
 !
 allegro.cz##.opbox-sheet.card:has(div[data-box-name^="allegro.ads."])
+alza.cz,alza.sk#?#.browsingitem:-abp-has(.sponsoredcommodity)
 csfd.cz#?#.widget-group-2 li:-abp-has(div.ad-pmg)
 csfd.cz#?#.ct-related:-abp-contains(/^\s+Reklama/)
 doktorka.cz#?#.block-imageblock:-abp-contains(Reklama)
