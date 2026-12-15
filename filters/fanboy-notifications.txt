@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: QcuXXswvAS9FUUVB5HYn2A
-! Version: 202612130302
+! Checksum: d1xwqsqSI9nhYZmST3JhMw
+! Version: 202612150303
 ! Title: Fanboy's Notifications Blocking List
-! Last modified: 13 Dec 2026 03:02 UTC
+! Last modified: 15 Dec 2026 03:03 UTC
 ! Expires: 1 days (update frequency)
 ! License: http://creativecommons.org/licenses/by/3.0/
 ! Please report any unblocked content or problems by email or in our forums

@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: AzpnPB74xyfgORZG98rCWg
-! Version: 202612130302
+! Checksum: A4H0rmWxXBFIVpNG0jbc6w
+! Version: 202612150303
 ! Title: KoreanList
-! Last modified: 13 Dec 2026 03:02 UTC
+! Last modified: 15 Dec 2026 03:03 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=111
 ! Licence: https://easylist.to/pages/licence.html

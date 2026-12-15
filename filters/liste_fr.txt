@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: rec+OPicMagYKB6NtScMXA
-! Version: 202612130302
+! Checksum: 8HzxXeI/3LkmWYEXI+ziZQ
+! Version: 202612150303
 ! Title: Liste FR
-! Last modified: 13 Dec 2026 03:02 UTC
+! Last modified: 15 Dec 2026 03:03 UTC
 ! Expires: 1 days (fréquence des mises a jour automatiques)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=91
 !
@@ -3700,15 +3700,6 @@ voethrusts.cfd
 ||enviousinevitable.com^
 ||enviousthread.com^
 ||enx1li3pghve5cz1iqzk.cyou^
-||eomail1.com^
-||eomail2.com^
-||eomail3.com^
-||eomail4.com^
-||eomail5.com^
-||eomail6.com^
-||eomail7.com^
-||eomail8.com^
-||eomail9.com^
 ||eonads.com^
 ||eongoats.top^
 ||ephodrolfe.com^
@@ -10245,7 +10236,6 @@ $stylesheet,third-party,domain=1fichier.com|7-up.net|9xupload.me|allviid.xyz|dai
 ||papvacances.fr/images/*-partenaire-
 ||papystreaming.*/bn-cs.gif
 ||parlonspiscine.com/pubs/
-||partenaire.leparticulier.fr^$third-party
 ||partners.challenges.fr^
 ||passback.free.fr/console/html/pub.html
 ||passeportsante.net^*/controls/pub/
@@ -13182,7 +13172,6 @@ fipradio.fr,francemusique.fr,girlsgogames.fr,jeu.fr,lesoir.be,lestrepublicain.co
 decitre.fr##.advertise
 lemoniteur.fr,skipass.com,telerama.fr##.advertisement
 ccm.net,commentcamarche.com,commentcamarche.net,latribune.fr,nouvelobs.com,traildesforts.com##.advertising
-statistiks.fr##.adz
 aufeminin.com##.af-block-native
 permaculteurs.com##.aff
 neko-sama.fr##.aff-wrapper

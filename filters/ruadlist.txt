@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: QWt7sAViu3XcKjltEgqnKg
-! Version: 202612130302
+! Checksum: CAk01h/NO0AleO27QtkeUg
+! Version: 202612150303
 ! Title: RU, UA, UZ, KZ
-! Last modified: 13 Dec 2026 03:02 UTC
+! Last modified: 15 Dec 2026 03:03 UTC
 ! Expires: 1 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -2163,7 +2163,7 @@ www.kinopoisk.ru##body[class*="body"] {overflow:auto;}
 /play/?ref=*/play/*$third-party,subdocument
 /player/ads.php?cp.host=$xmlhttprequest
 /plugins/adhelper/*
-/plugins/kinobalancer/assets/front/vdeos/otvetai$media,~third-party
+/plugins/kinobalancer/assets/front/*/otvetai$media,~third-party
 /plz.somechange.js?
 /popin.js$domain=~lacoste.com
 /popin4.js
@@ -11892,6 +11892,7 @@ onlinemusic.com.ua###GoodVane
 cheline.com.ua###IUAfinanceBlock
 samods.ru###LeftBox
 www.i.ua###Premium
+mult-fan.tv###RKN
 7days.ru,vokrug.tv###RutubeFlyroll
 7days.ru###RutubePlayerNews
 urod.ru###Stage
@@ -12036,7 +12037,7 @@ psytests.org,psytests.org.ru###beyond
 delo.ua###bg-brander-promo
 topgame.su###bg_img
 litportal.ru###biblio_book__read > h2
-sdamgia.ru###bigBanner
+russianfood.com,sdamgia.ru###bigBanner
 sportandbets.com###bk-rating-aside
 ndscalc.ru###bkbanner
 cyberinfo.ru###bl_05
@@ -12933,6 +12934,7 @@ gamegpu.com,hi.dn.ua,slavinfo.dn.ua###sp-top-banners
 vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has([aria-label^="Вам видны"])
 vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has([data-testid="feed_replaced_item_notify_modal"])
 vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 > span + span + span + span)
+vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 ~ span > span + span + span)
 rebill.me###space
 rebill.me###space + a[target="_blank"]
 31tv.ru###special-link
@@ -13293,6 +13295,7 @@ gastronom.ru##.adfox-banner
 www.onliner.by##.adfox-banner-background
 magnit.ru##.adfox-carousel-skeleton-wrapper
 profile.ru##.adfox-hidden
+www.kinopoisk.ru##.adfox-slot
 smotrim.ru##.adfox-topline
 baby.ru##.adfox-video-desk
 ren.tv##.adfox-wrapper
@@ -13505,6 +13508,7 @@ myfin.by,tsargrad.tv##.article__banner
 info.sibnet.ru##.article__banner-link
 the-day.ru##.article__block_type-productSet
 studopedia.net##.article__content > table[width="336"]
+snob.ru##.article__content__bottom-ad
 hi-fi.ru##.article__content__zen
 tsargrad.tv##.article__dpen
 novorosinform.org,tsargrad.tv##.article__dzen
@@ -14052,7 +14056,7 @@ facenews.ua##.bnblock
 1istochnik.ru##.bnbox
 newdaynews.ru#?#.bnd-cnt:-abp-has(> [class] > b:-abp-contains(Новости партнеров))
 spbit.ru##.bnnr
-apostrophe.ua,bitcryptonews.ru,info24.ru,news.ru,ogolosha.ua,turizm.ru##.bnr
+apostrophe.ua,bitcryptonews.ru,info24.ru,news.ru,ogolosha.ua,turizm.ru,varlamov.me##.bnr
 splkirov.ru##.bnr-2horizontal
 newauto.kz##.bnr-tall
 punkt-a.info##.bnr-top
@@ -15027,6 +15031,7 @@ news.zerkalo.io,tut.by##.impl-vscroll-container[style="max-height: 1200px;"]
 baraholka.onliner.by##.important.b-fleamarket__right-block
 avtonovostidnya.ru,gdeichto.ru##.in
 allboxing.ru##.in-article-banner
+snob.ru##.in-content-ad-slot
 mcmaison.ru##.in-content-recomendations
 kinonavigator.ru##.in-list-banner-env
 hdkinoteatr3.net##.inRek
@@ -15244,6 +15249,7 @@ asn.in.ua##.lenta > .clear_block + hr
 yap.ru,yaplakal.com#?#.lenta > tbody > tr:-abp-has(> .topic-header > .topic-header-parent > .mainpage-rank-container:empty)
 yap.ru,yaplakal.com#?#.lenta > tbody > tr:-abp-has(> .topic-header > .topic-header-parent > .mainpage-rank-container:empty) + tr
 yap.ru,yaplakal.com#?#.lenta > tbody > tr:-abp-has(> .topic-header > .topic-header-parent > .mainpage-rank-container:empty) + tr + tr
+hibiny.ru##.lenta_pca
 asn.in.ua##.lentanewspost > .clear_block + hr
 cubiq.ru##.lets-review-block__aff
 rzd-partner.ru##.lg-banner
@@ -16988,6 +16994,7 @@ vitaportal.ru##.vHeight300
 batsa.me,express-novosti.ru##.v_adv
 val.ua##.val-external__top-banner
 val.ua##.val-sidebar
+varlamov.me##.varlamovBanner
 loveradio.ru##.vbanners
 upl.ua##.vbet-mid
 myshave.ru##.vbmenu_popup + div[align="center"]:not([id]):not([class])
@@ -18717,7 +18724,6 @@ losst.pro##aside > .widget_block
 city.ogo.ua,glory-magazine.com.ua##aside > .widget_media_image
 hersonweek.net##aside > .widget_search + .widget_text
 zarlit.com##aside > a > img
-hibiny.ru##aside > a[href="/pek/"]
 versii.if.ua##aside > a[href]:not([href^="/"]):not([href^="https://versii.if.ua"])
 repetit-center.ru##aside > a[href][onclick="return !window.open(this.href)"]
 1hd1080.info,1hd1080tv.info,2hd1080.info,newsbalt.ru,via-midgard.com##aside > a[href][target="_blank"]
@@ -19940,6 +19946,7 @@ sdamgia.ru##div[style="margin:0; position:relative"]
 holm.ru##div[style="max-height:250px"]
 gagadget.com##div[style="min-height: 249px;"]
 news.ru##div[style="min-height: 250px; margin: 15px 0"]
+wifigid.ru##div[style="min-height: 250px;"]
 meteopost.com##div[style="min-height: 300px;"]
 football24.ua##div[style="min-height: 375px;"]
 my.mosenergosbyt.ru#?#div[style="min-height: 50px;"]:-abp-has(> img[src*="/file/id_content:"])
@@ -20202,6 +20209,7 @@ slavutich.cn.ua##img[src*="/image/banners/"]
 browserss.ru##img[src*="/images/Banner_"]
 telesputnik.ru##img[src*="/images/ads/"]
 3ddd.ru,itc.ua,mc.today,newsua.ru,profidom.com.ua,smolnarod.ru,ternopoliany.te.ua,thepage.ua,tv-gubernia.ru,ua.news,vmeste.tv,voip.ru,yablor.ru##img[src*="/images/banner"]
+russianfood.com##img[src*="/images/blg."]
 iviche.com##img[src*="/images/commertials/"]
 manutd.ru##img[src*="/images/pari/"]
 upl.ua##img[src*="/images/puma_"]
@@ -21571,6 +21579,7 @@ igdz1.ru^$script,domain=igdz.ru
 ||cdn.livetv*.me/html/$subdocument
 ||cdn.livetv*.me/tmp/$subdocument
 ||cdn.muzofon.tech/banner/$image
+||cdn.nemedia.codes/js/player/*/main.js
 ||cdn.net.ru/config.js
 ||cdn.pljs.ru/*/*.xml|$xmlhttprequest
 ||cdn.pljs.ru/b|$xmlhttprequest
@@ -22108,7 +22117,8 @@ igdz1.ru^$script,domain=igdz.ru
 ||hi-fi.ru/bitrix/images/
 ||hi-fi.ru/js/bidding.js
 ||hi-fidelity-forum.com/_partners/
-||hibiny.ru/images/peks/
+||hibiny.ru/js/adfox_
+||hibiny.ru/js/scripts_floorad.js
 ||hideip.me^$script
 ||hideme.ru/images/prx/prx_bnr_
 ||hiex.ru/promo/
@@ -23245,7 +23255,9 @@ igdz1.ru^$script,domain=igdz.ru
 ||rusradio.ru/static/heart-widget.js
 ||russian.fi/include/banners.php
 ||russiandc.com/ebs_show.php?
-||russianfood.com/js/informb_
+||russianfood.com/*/ad_banner_
+||russianfood.com/images/blg.
+||russianfood.com/rt/rt_all.js
 ||russiatoday.ru/nbc/
 ||russiatoday.ru/static/views/wMainBannerTop.
 ||russpornotube.com/ext/
@@ -24087,10 +24099,10 @@ igdz1.ru^$script,domain=igdz.ru
 ! ловушка для обфускации дзена: главная, статьи, новости, погода
 /^https:\/\/static\.dzeninfra\.ru\/s3\/zen-apps\/[^?]*\/(?:[^/?0-9]*[0-9]){5}[^/?]*(?:\?.*)?$/$script
 /^https:\/\/static\.dzeninfra\.ru\/s3\/zen-apps\/[^?]*\/[^/?]*\.(?:d|mode|mobe|mob)\.bundle\..*$/$script
+://dzen.ru/pogoda/$script,xmlhttprequest
 ||dzen.ru/a/$csp=script-src 'unsafe-inline' 'unsafe-eval' data: static.dzeninfra.ru/react/ static.dzeninfra.ru/s3/zen-apps/ static.dzeninfra.ru/s3/zen-lib/ yandex.ru/ads/ vk.com/dist/ vk.com/js/api/videoplayer.js vk.com/dist/public/api/
 ||dzen.ru/articles$csp=script-src 'unsafe-inline' 'unsafe-eval' data: static.dzeninfra.ru/react/ static.dzeninfra.ru/s3/zen-apps/ static.dzeninfra.ru/s3/zen-lib/ yandex.ru/ads/ vk.com/dist/ vk.com/js/api/videoplayer.js vk.com/dist/public/api/
 ||dzen.ru/news$csp=script-src 'unsafe-inline' 'unsafe-eval' data: static.dzeninfra.ru/react/ static.dzeninfra.ru/s3/zen-apps/ static.dzeninfra.ru/s3/zen-lib/ yandex.ru/ads/ vk.com/dist/ vk.com/js/api/videoplayer.js vk.com/dist/public/api/
-||dzen.ru/pogoda/$script,xmlhttprequest
 ||static.dzeninfra.ru/s3/zen-apps/*/*/*/$script
 !
 $csp=script-src-attr 'none',domain=eurointegration.com.ua|sportanalytic.com|notebookcheck-ru.com|businessua.com
@@ -24125,7 +24137,7 @@ https://*adtech_uid=$~third-party,xmlhttprequest,domain=livejournal.com|olegmaka
 ||newsyou.info/wp-content/plugins/gtranslate/
 ||newsyou.info^$csp=script-src-elem 'self' https:
 ||ng72.ru^$csp=script-src 'self' 'unsafe-eval' https:
-||pikabu.ru/ajax/*?vnH9h=$xmlhttprequest
+||pikabu.ru/ajax/*?voH9h=$xmlhttprequest
 ||ritsatv.ru^$csp=script-src
 ||ritsatv.ru^$popup
 ||ritsatv.ru^$~document
@@ -24223,6 +24235,7 @@ pikabu.ru#?#article:-abp-has(> .story__main > div[class] > span:empty)
 pikabu.ru#?#article:-abp-has(> .story__main > div[class] ~ :empty ~ div[class])
 pikabu.ru#?#article:-abp-has(> .story__main > div[class] ~ :not([class]))
 pikabu.ru#?#article:-abp-has(> .story__main > div[class] ~ span)
+pikabu.ru#?#article:-abp-has(> .story__main > span:empty)
 pikabu.ru#?#article:-abp-has(> .story__main:not(:-abp-has(*)))
 kp.kg,kp.kz,kp.ru,md.kp.media#?#body > #app div:-abp-properties(background-color: rgb(225, 231, 235))
 sdamgia.ru##center > div[id][style]
@@ -24261,10 +24274,10 @@ $popup,domain=rstprgapipt.com|temp2cdn.link|temptcdn.com
 .org/$third-party,domain=gorodyshka.link|kurolesya.link|perepolokha.link|player.temptcdn.com|shortener2.link|tazaromikaz.link
 /ad-rotator/ad-list.json
 /ad-rotator/vast.xml
-/akod0p?$third-party,xmlhttprequest
 /api-integration/*?unique=$third-party,xmlhttprequest
 /api-integration/ad-rotator/*$third-party,xmlhttprequest
 /api-integration/assets/*.txt?*=$third-party,xmlhttprequest
+/papk1bctlkst?$third-party,xmlhttprequest
 /vast/ad-rotator/*
 ?utm_source=veoveo$popup
 ||antonshipanov.org^$third-party
@@ -24609,6 +24622,14 @@ livejournal.com,olegmakarenko.ru,periskop.su,shakko.ru,shiro-kino.ru,vadimrazumo
 livejournal.com,olegmakarenko.ru,periskop.su,shakko.ru,shiro-kino.ru,vadimrazumov.ru##html.html-mobile div[class*=" false"]
 livejournal.com,olegmakarenko.ru,periskop.su,shakko.ru,shiro-kino.ru,vadimrazumov.ru##html.html-mobile div[class*="--hideable"]
 livejournal.com,olegmakarenko.ru,periskop.su,shakko.ru,shiro-kino.ru,vadimrazumov.ru##html.html-mobile div[data-banner-place-id]
+! новая версия livejournal.com, временные правила
+livejournal.com##.rb-post__after-banner
+livejournal.com##.rb-post__aside-banner
+livejournal.com##div[class$="_banner"]
+livejournal.com##div[class*="_ad "][class$="_ad"]
+livejournal.com##div[class*="_billboard"]
+livejournal.com##div[data-ad-anchor]
+livejournal.com##div[style^="--ad-groove"]
 !
 ! Mail.ru
 ! Общие
@@ -25764,12 +25785,12 @@ www.ukr.net##[data-report-ad-id]
 @@://yandex.ru/|$generichide
 @@||yandex.ru/ads/system/adsdk.js|$script,domain=yandex.ru
 ya.ru##.i-mini-bem[class*="banner"]
-ya.ru##[style*="feed"][style*="min-height:"]
+ya.ru##.rythm-feed-ssr
 ya.ru##body > div[data-hydration-id] > [href^="https://yabs.yandex.ru/count/"] + div
 ya.ru##body > div[data-hydration-id] > div > [src^="https://yabs.yandex.ru/count/"] + div
-ya.ru##html[class*="secltion_top "] main > div[class*="__"] ~ div[class*="__"] ~ div[class*="__"] > div
+ya.ru##html[class*="secliton_top "] main > div[class*="__"] ~ div[class*="__"] ~ div[class*="__"] > div
 ya.ru##section[class^="reaso"]
-ya.ru##section[style*="secltion-items-count:"]
+ya.ru##section[style*="secliton-items-count:"]
 ya.ru##ul[class*="-section__list"]
 ya.ru,yandex.ru,yandex.*##.AdvProductGallery
 ya.ru,yandex.ru,yandex.*##.AdvSnippetFeature
@@ -25966,6 +25987,7 @@ dzen.ru,sportsdzen.ru##a[href*="://t.mail.ru/redir/"]
 dzen.ru##a[href^="https://trk.mail.ru/"]
 dzen.ru#?#article:-abp-has(> div[data-ad-type])
 dzen.ru#?#div:-abp-has(> .adv-skeleton___main)
+dzen.ru##div[class*=" Advert"][class*="fullScreenContainer"]
 dzen.ru##div[class*="--corner-banner_"]
 dzen.ru##div[class*="-top-ad-"]
 dzen.ru##div[class*="_isRtb-"]

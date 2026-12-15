@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: 0mr1T+bfFYu4rkfX/+nROg
-! Version: 202612130302
+! Checksum: r/zL/hzqvIYZQ9/WZ5czkQ
+! Version: 202612150303
 ! Title: EasyList China
-! Last modified: 13 Dec 2026 03:02 UTC
+! Last modified: 15 Dec 2026 03:03 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://github.com/easylist/easylistchina/
 !
@@ -1321,9 +1321,29 @@ newduba.cn###jq_youxi
 ||hash.trafficmanager.net^
 ||trafficmanager.net/o.js
 !
+||xlppzplwridpru.com^
+||l7n5uc7at.com^
+||prescription64.com^
+||fyaxqe5gn.com^
+||dzpk40da28.com^
+||40c0tbqi5f.com^
+||06t61ogyqt.com^
+||nduvmxrh.com^
+||6aerim5udv.com^
+||d7hjyj6s02.com^
+||6mfdtibxf1.com^
 ||xxrcueex1.com^
 ||e5er9tfyh.com^
 ||represent27.com^
+||ft114i56v.com^
+||rnzmwexic.com^
+||cfq892pkj.com^
+||p7kgoxrho.com^
+||ehkyqsuth.com^
+||3yj762zel0.com^
+||ii632z81q4.com^
+||reception88.com^
+||rrunion.com^$third-party
 ||ycrzo5n1vj.com^
 ||restroom23.com^
 ||2q09zlupl7.com^
@@ -10227,6 +10247,7 @@ meijutt.*/js/pcjs/
 ||kmh001.com/images/ad/
 !------------------------Specific element hiding rules------------------------!
 159i.net##.a3
+91porna.com##.ssp-layout
 mousetester.cn##.sb
 mousetester.cn##.promos
 wenshushu.cn##.not-tree > .mer-item

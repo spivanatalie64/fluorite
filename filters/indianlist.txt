@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: vGupE51sHrn9oDQn4HijBg
-! Version: 202612130302
+! Checksum: 3Pr8x+B/2zfH8xqUwa6i+g
+! Version: 202612150303
 ! Title: IndianList
-! Last modified: 13 Dec 2026 03:02 UTC
+! Last modified: 15 Dec 2026 03:03 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html
@@ -904,6 +904,7 @@ perfection-ias-upsc$domain=nextbihar.com
 ||abp-dashboard-prod.s3.ap-south-1.amazonaws.com/assets/images/marketting-banners/
 ||abplive.com//testfeeds/banners/
 ||abtakkhabar.com/wp-content/uploads/2023/06/Screenshot_2023-06-01-12-18-07-223-
+||actionkhabar.com/public/storage/adse/
 ||ada.lk/assets/assets/images/danweem/advr_
 ||adalytics.prixacdn.net/media/albums/unnamed_xDI8wJxhRa.gif$domain=arghakhanchi.com
 ||adalytics3.prixacdn.net/media/albums/1200_x_100_New_
@@ -2247,6 +2248,13 @@ perfection-ias-upsc$domain=nextbihar.com
 ||esangbadkonika.com^*/ad/
 ||esimana.com/uploads/advertisement/category-499380923-1463207248422140-4246640014560634110-n-ubukhYhfnflruC8Sjs2GkIuNYFcRGCn3a3f5plgT.jpg
 ||esimana.com/uploads/advertisement/category-for-online-khabar-1-M47R41PCD45J9Ijpfn2jKv9Ysr34b5azFSIkLMzc.jpg
+||eswastika.com/6thcross1.jpg
+||eswastika.com/airindia1.jpg
+||eswastika.com/amul1.jpg
+||eswastika.com/patanjali1.jpg
+||eswastika.com/pioneer1.jpg
+||eswastika.com/sunrise1.jpg
+||eswastika.com/uptourism1.jpg
 ||etvlive.in/v-uploads/v-ads/
 ||euttorpurbo.com/images/add/
 ||exness.com/media/banners/$third-party
@@ -4212,6 +4220,8 @@ perfection-ias-upsc$domain=nextbihar.com
 ||protidinersangbad.com/templates/web-ps/images/shawpno25july.jpg
 ||protidinersangbad.com/templates/web-ps/images/walton
 ||protidinersangbad.com^*/fsibl.jpg
+||protidinkar.com/wp-content/uploads/2025/10/congenial.jpg
+||protidinkar.com/wp-content/uploads/2025/10/humanity.jpg
 ||provaati.com/media/PhotoGallery/2021December/WhatsApp-Image-2022-06-07-at-52218-PM-2206071257.jpeg
 ||ptbnews.in/wp-content/uploads/2023/03/khadri.jpg
 ||ptcnews-wp.s3.ap-south-1.amazonaws.com/special-events/Banner-360x510-px_0e576c49854b5b99e65f7007f289d637.jpg
@@ -4297,7 +4307,10 @@ perfection-ias-upsc$domain=nextbihar.com
 ||rajdhanidaily.com/wp-content/uploads/2020/09/20770522online.gif
 ||rajdhanidaily.com/wp-content/uploads/2020/12/ADBL_New20770512.gif
 ||rajdhanidaily.com/wp-content/uploads/2021/09/hamropatro-remit-squre.gif
+||rajdhanidaily.com/wp-content/uploads/2021/09/hamropatro-remit.gif
+||rajdhanidaily.com/wp-content/uploads/2021/10/800x125-GIF.gif
 ||rajdhanidaily.com/wp-content/uploads/2026/10/xtreme-1100x120-1.jpg
+||rajdhanidaily.com/wp-content/uploads/2026/11/Aston_Still2.jpg
 ||rajkaaj.in/images/rajkaaj_add/
 ||rajsattapost.com/wp-content/uploads/2026/04/apirltop.jpeg
 ||rakhewaldaily.com^*/345Final%20logo%20(1).jpg
@@ -5573,7 +5586,7 @@ balotranewstrack.com###HTML860
 battinatham.com,bhopalsamachar.com,jaldhakanews.com,kalviseithi.net,radionagarik.websoftitnepal.com,sahibganjnews.com,tonnalukal.com,top99breakingnews.blogspot.com###HTML9
 exprestamil.com###HTML94
 99samacharexpress.in,coverageindia.com,digitalindia18.com,dth.news,evisionnews.co,gidhaur.com,gzpnews.com,hamaramahanagar.in,jansanvadnews.in,kanaighatnews.com,khabarexpertnews.in,liveaaryaavart.com,madhepuratimes.com,malabarflash.com,nnb.com.bd,pinkcitynews.in,probashbd.news,publicpravakta.com,shaharaman.com,siyanenews.com,thattungal.com,ukliveuttrakhand.com,unmaikal.com,vanniexpressnews.com,vijaytimes.com###Image1
-evisionnews.co,madhepuratimes.com,malabarflash.com,nepalmother.com,thattungal.com###Image10
+evisionnews.co,madhepuratimes.com,malabarflash.com,nepalmother.com,thattungal.com,vyganews.com###Image10
 nepalmother.com###Image10_img
 evisionnews.co,gidhaur.com,madhepuratimes.com,malabarflash.com,nepalmother.com,thattungal.com###Image11
 poonththalir.blogspot.com###Image119
@@ -5581,7 +5594,7 @@ madhepuratimes.com,nepalmother.com,thattungal.com###Image12
 poonththalir.blogspot.com###Image125
 madhepuratimes.com,thattungal.com###Image13
 gidhaur.com,kalvinews.com,madhepuratimes.com,thattungal.com###Image14
-madhepuratimes.com,thattungal.com###Image15
+madhepuratimes.com,thattungal.com,vyganews.com###Image15
 madhepuratimes.com,nepalmother.com,poonththalir.blogspot.com,thattungal.com###Image16
 madhepuratimes.com,thattungal.com###Image17
 madhepuratimes.com,nepalmother.com,thattungal.com###Image18
@@ -5918,6 +5931,7 @@ allwnews.com,heronewsonline.com,indiapolkhol.in,indiawarta.com,jannewslive.com,n
 anondobarta.com,brajpatrika.com,cgimpact.org,jamalpurbarta.com,thebharatnama.com,thepunjabwire.com,uthayam.lk###header-right-sidebar
 anuragdarshan.com###header-right-sidebar .widget_media_image:not(#media_image-7)
 thedailybarta.com###header-section .my-1
+vyganews.com###header-wide
 sankhnaad.com###header-widget
 keralaviews.com###header-widgets
 lokmat.com,lokmatnews.in###headerBanner
@@ -5928,7 +5942,7 @@ newsview.lk###headerright
 bspabla.com###heatmapthemead-primary-sidebar
 sachkaujala.com###herald_video_widget-2
 bhopalsamachar.com,shivpurifirst.com,uttarakhandhindinews.in###home-ads
-bijoyeralo.com,dailyusharbani.com,kalerkotha.com,kalerpost.com,prothomsurjadoy.com,rangpur24.com,sokalershironam.com,swadhinbangla.com###home-online-poll
+bijoyeralo.com,dailyusharbani.com,globalsylhet24.com,kalerkotha.com,kalerpost.com,prothomsurjadoy.com,rangpur24.com,sokalershironam.com,swadhinbangla.com###home-online-poll
 uttareralo24.com###home_page_ad
 apkhabar.com,fonijkorea.net,khaptadmalikanews.com,neelkanthafm.com,nirakarankhabar.com,prabhatpheri.com.np###homeads
 dainikvatibangla.com###id
@@ -6102,6 +6116,7 @@ amethilive.com###newsx_heading-7
 aarthikbazarnews.com###no-premodal-wrap
 bharatvarshnews18.com###np-block_104
 ghaziabad365.com###npkit-recent-posts-5
+telugu.gizbot.com###oitaboola
 onlinekhabar.com###ok-box-ad-wrap .carousel
 onlinekhabar.com###ok18-roadblock-wrap
 outlookhindi.com###olh-rhs1
@@ -6821,7 +6836,7 @@ malayalam.indiatoday.in##.adsection
 aajbangla.in##.adsense-inject
 lionexpress.in##.adsense-wrap
 nepalesediaspora.com##.adsgo
-dainiki.com##.adsimage
+dainiki.com,onlinetvnepal.com##.adsimage
 nepalpage.com##.adsimage img:not(.wp-image-143293)
 janatatimes.com##.adsimage img:not(.wp-image-63475)
 iamkhabrilal.com##.adsimgs
@@ -7061,6 +7076,7 @@ paathoknews.com##.better-ads-listitemad
 4pmnewsonline.com##.betteradscontainer
 mathrubhumi.com##.bg-adBackground
 humsamvet.com##.bg-color-gray-fot
+dailyadin.com##.bg-gray-200
 ajkerpatrika.com##.bg-gray-50
 dailyamardesh.com##.bg-gray-50[class*=" w-[160px]"]
 janpadnewslive.com##.bg-gray:has(> .swiper)
@@ -7074,7 +7090,6 @@ timesnowhindi.com,timesnowmarathi.com##.bggrayAd
 lalkhabar.com##.bichar
 bidrohee.com##.bidro-content_4
 anytechtune.com##.big-add
-sonalinews.com##.big-banner-left
 bangla71news.com,banglarjamin24.com,crimeexpressbd.com,satkhiraprotidin.net,sobkhobar.com##.biggapon
 capitallivenews.com##.bignews_slider
 mediapunjab.com##.bigposter
@@ -7380,6 +7395,7 @@ kayakairan.com,purbanchal.com##.dialog-widget
 dailyfaridgonj.com##.digital-newspaper-advertisement-block
 biniyogbarta.com##.divAdvertisement
 ukmalayalampathram.com##.div_ad_rgt
+chattogram24.news##.dmbv-container
 dinamalar.com##.dmr-sticky
 ajakoartha.com##.dn-container
 newspr.live##.dns-caption-below
@@ -7496,8 +7512,8 @@ thurannakathu.com##.elementor-widget-penci-custom-sliders
 theeditor24.com##.elementor-widget-penci-featured-boxes
 unmai.in##.elementor-widget-pixwell-ad-image
 lakfmnews.lk##.elementor-widget-rt-image
-damrua.com,dobrynews.in,graminujala.com,hamarahathras.com,manavadhikarsandesh.com,navinawaznews.com,nirbhiknazar.com,pandhurnahalchalnews.in,punjablivenews.in,rsnews24.com,samachardoot.in##.elementor-widget-shortcode
 kasaragodchannel.com#@#.elementor-widget-shortcode
+damrua.com,dobrynews.in,graminujala.com,hamarahathras.com,manavadhikarsandesh.com,navinawaznews.com,nirbhiknazar.com,pandhurnahalchalnews.in,punjablivenews.in,rsnews24.com,samachardoot.in##.elementor-widget-shortcode
 mohanagarnews.com##.elementor-widget-shortcode .entered:not(iframe)
 barisalbani.com##.elementor-widget-shortcode .size-full
 arohitodaynews.in,asiantimes.in,banglasangbad24.com,bharatsarathi.com,crimekhabarbihar.com,dainikdarpan24.com,dainiksamvad.in,gmbnews.in,indiadhuandhar.in,jharkhandjansandeshtimes.com,kelanchaltimes.in,mpcnews.in,mpnewsupdate.com,news9india.in,newsinbihar.com,newsinrajasthan.com,onlinebhaskar.com,pnews.co.in,themukhbir.com,thepubliclivenews.in##.elementor-widget-shortcode img
@@ -8001,6 +8017,7 @@ newsplus21.com##.level_9
 anweshanam.com##.level_after_3
 deshkiaawaz.in##.lhk-ads-container
 maatram.org##.lightwidget-widget
+asiatimes.co.in##.limra-bottom-ad
 damaulionline.com##.list-advertisement
 heralokhabar.com##.list_ads
 haribhoomi.com##.listing-style-one:has(> .ad-placeholder-300)
@@ -8707,7 +8724,6 @@ gorkhalikhabar.com##.sm-main-adv-box
 rashtranayaknews.com##.small-adv
 reportersnepal.com##.small-arthik-widget
 agaminews.com##.small-banner-2
-sonalinews.com##.small-side-banner-wrapper
 ajkerprosongo.com##.smart-banner
 newsdeskkannada.com##.smart-head-mid .h-text
 kundapraa.com##.smart-head-row .h-text img
@@ -9124,6 +9140,7 @@ newstm.in##.tp[id^="Article"]
 damstv.com,meroonline.com##.tr-ad
 24newspress.com,polikai.com,swapnilsansar.org##.tr_e3lan-widget
 onlinekhabar.com##.tribox-add
+kannadadunia.com##.tv-ad-wrap
 kannadadunia.com##.tv-lazy-ad
 mhone.in##.two-ads
 dailybangladeshmedia.com##.two_advertisement
@@ -9598,7 +9615,7 @@ samvadbharatnews.com##[alt*="Advertise"]
 varta24live.com##[alt*="Advertisement"]
 lionexpress.in##[alt*="Bilonaa Art"]
 khabarpost.com##[alt="Ads"]
-anweshanam.com,banijyapost.com,cgwebnews.in,ibc24.in,khabargaon.com,madhyom.com,nepaltimes.net,newscircle.in,publicnext.com,unitednewskannada.com,uttorbangla.com,vorerbangladesh.com##[alt="Advertisement"]
+anweshanam.com,banijyapost.com,cgwebnews.in,ibc24.in,khabargaon.com,madhyom.com,nepaltimes.net,newscircle.in,nykagoj.com,publicnext.com,unitednewskannada.com,uttorbangla.com,vorerbangladesh.com##[alt="Advertisement"]
 ramroonline.com##[alt="RG Creations - Vertical Ad"]
 tamilvanakkam.com##[alt="Short Term Rental - Toronto"]
 prothomsurjadoy.com##[alt="ad728"]
@@ -9612,6 +9629,7 @@ sawalnepal.com##[class$="-ad"]
 ejanakpurtoday.com##[class$="-ads"]
 gunjankhabar.com,seroferonews.com##[class$="_ads"]
 yoyocial.news##[class*="  ad-"]
+zeenewstelugu.com##[class*=" TopBanner-"]
 thedailybijoynews.com##[class*=" bn-"]
 dhakamail.com##[class*=" h-[120px]"]
 agamirsomoy.com,dhakamail.com##[class*=" h-[250px]"]
@@ -9626,13 +9644,13 @@ raftaar.in,telugutimes.net##[class*="-add-"]
 abpcrimenews.com##[class*="-ads"]
 epaper.samyukthakarnataka.com,epaperdainikaikya.com,kpepaper.asianetnews.com##[class*="-ads-"]
 titopati.com##[class*="-adv"]
-amaderkhobor24.com,shomoyerkhabor24.com,tv19online.com##[class*="-banner"]
+amaderkhobor24.com,shomoyerkhabor24.com,sonalinews.com,tv19online.com##[class*="-banner"]
 ekusheysangbad.com##[class*="-banner"]:not(.culture-banner-1)
 channelionline.com##[class*="AdSlot_slot__"]
 vikatan.com##[class*="__ad"]
 aagyakhabar.com,emadheshtoday.com,garimakhabar.com,khabarmadhesh.com,madheshonline.com,nagarikpana.com,publicsandesh.com,sagarmathakhabar.com,vanipress.com,yuwadaily.com##[class*="__ads"]
 ekhabarnet.com##[class*="__ads"] img
-zeenews.india.com##[class*="__ads_box_"]
+zeenews.india.com,zeenewstelugu.com##[class*="__ads_box_"]
 zeenews.india.com##[class*="__topBanner"]
 morbiupdate.com,narayanganjerkhabar.com##[class*="_ad_"]
 usharbani.com##[class*="_ads_"]
@@ -9668,6 +9686,7 @@ cinema.dinamalar.com##[class*="h-[286px]"]
 dainikhawk.com##[class*="hawk-ad-"]
 sangbad.net##[class*="insaafAd"]
 khabarmantra.net##[class*="km-ad-"]
+dailyadin.com##[class*="lg:justify-self-center"]
 gsnewsbd.com##[class*="max-w-"] img:not([alt="logo"])
 drishyam.news##[class*="min-h-[100px]"]
 newsworldweb.in##[class*="min-h-[120px]"]
@@ -10617,6 +10636,7 @@ trttamilolli.com##img[alt="SAT"]
 eyenewsbd.com##img[alt="ad image"]
 deshabhimani.com,knanayaworld.com,newsarchives24.com,ujyaaloonline.com##img[alt="ad"]
 kolomerkotha.com##img[alt="ad300"]
+globalsylhet24.com##img[alt="ad600"]
 dailynewsbd24.com,dailyrangpur.com,dainikvatibangla.com,dinajpur24.com,durantabarta.com,kolomerkotha.com,nobojagorontv.com,pakundiapratidin.com,swadhinbangla.com##img[alt="ad728"]
 buxaruptodate.com##img[alt="add buxar"]
 buxaruptodate.com##img[alt="ads buxar"]
