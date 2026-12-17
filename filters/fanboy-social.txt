@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: q3tvUj5g4DpYbdyIo6TORQ
-! Version: 202612150303
+! Checksum: gvkHBKkOfMoH60SQqfbflw
+! Version: 202612170302
 ! Title: Fanboy's Social Blocking List
-! Last modified: 15 Dec 2026 03:03 UTC
+! Last modified: 17 Dec 2026 03:02 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://easylist.to/
 ! License: http://creativecommons.org/licenses/by/3.0/
@@ -285,7 +285,6 @@
 /shareit.js
 /shareon.iife.js
 /shareon.min.css
-/sharer.js
 /sharethis-buttons.js
 /sharethis.js
 /shareThisIcons.png
@@ -10618,6 +10617,7 @@ cbssports.com##.SocialIconsBar
 kosu.org,suntimes.com,tageblatt.de##.SocialLink
 complex.com##.SocialLinks__SocialButtonsContainer-sc-vif6xs-0
 itprotoday.com##.SocialShare
+sbs.com.au##.SocialShareSection-module__qe0nXW__shareSection
 timesnownews.com##.SocialShare_followrow__SHotd
 worldathletics.org##.SocialShare_root__3h83X
 sf.gazetteer.co,streetsblog.org##.SocialSharing_socialSharingItems__wdJu8
@@ -14065,7 +14065,6 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 @@||iconspedia.com/icon/$image,~third-party
 @@||inscience.news/svc/getscript.aspx$script,~third-party
 @@||instagram.com/p/$subdocument,third-party
-@@||jsdelivr.net/npm/sharer.js
 @@||kinogoo.cc/engine/classes/min/index.php$~third-party,xmlhttprequest
 @@||livesicilia.it/wp-content/plugins/digistream/digiplayer/js/videojs-share.min.js?$script,~third-party
 @@||login.kataweb.it^*/sprite-social.png
