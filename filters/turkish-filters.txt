@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: EG+ZiAGNyiNaokIh47x/Aw
-! Version: 202612170302
+! Checksum: Fp6qF3JDC9cdVC8t//7GZQ
+! Version: 202612190303
 ! Title: Turkish Filters
-! Last modified: 17 Dec 2026 03:02 UTC
+! Last modified: 19 Dec 2026 03:03 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://gitlab.com/eyeo/filterlists/turkishfilters
 ! Licence: https://gitlab.com/eyeo/filterlists/turkishfilters/-/blob/main/LICENSE

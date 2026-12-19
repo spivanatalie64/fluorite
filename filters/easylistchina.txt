@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: 3asXe+NDm2t5GApoeflB8A
-! Version: 202612170302
+! Checksum: WieudMLWkPmLPffejFaclA
+! Version: 202612190303
 ! Title: EasyList China
-! Last modified: 17 Dec 2026 03:02 UTC
+! Last modified: 19 Dec 2026 03:03 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://github.com/easylist/easylistchina/
 !
@@ -615,7 +615,6 @@ wss://*.xyz:*?x=$third-party
 wss://*/api/wss/GetNotReadCount$third-party
 ||allyes.$third-party
 ||iyxdm.*/js/gad_
-||yinghua8.*/bar/
 ||zhizhizhizhi.oss-*.aliyuncs.com^
 !------------------------General element hiding rules-------------------------!
 ###ADtip
@@ -1321,9 +1320,28 @@ newduba.cn###jq_youxi
 ||hash.trafficmanager.net^
 ||trafficmanager.net/o.js
 !
+||mjcnps2nd.com^
+||xe9plzebu.com^
+||9ckex7lxg.com^
+||newspaper65.com^
+||edyt1mcjm4.com^
+||0tzyd4dq8c.com^
+||normally97.com^
+||aqcgskboy0.com^
+||interesting44.com^
+||v4xu4huain.com^
+||wuq8jsvy8u.com^
+||joxgcqnnao.icu^
+||v7d73e21yj.com^
+||ttqvocud.com^
 ||overnight22.com^
 ||cwi7dgpfj.com^
 ||vcbqs4tmw.com^
+||z49u4h2o5.com^
+||7ndwfkyel.com^
+||uzyywphj4.com^
+||cqdkxp5fh.com^
+||atpobfe1y.com^
 ||xunlaot.com^
 ||fznmt5c71b.com^
 ||uzsp2p4ca8.com^
