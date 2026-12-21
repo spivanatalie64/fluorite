@@ -1,8 +1,8 @@
 [Adblock Plus 3.1]
-! Checksum: 837T4cLmiprd49ivwJVo2g
-! Version: 202612190303
+! Checksum: 7lcM3CrItLinl18NPTg0OQ
+! Version: 202612210302
 ! Title: ABP filters
-! Last modified: 19 Dec 2026 03:03 UTC
+! Last modified: 21 Dec 2026 03:02 UTC
 ! Expires: 1 hours (update frequency)
 ! Homepage: https://gitlab.com/eyeo/anti-cv/abp-filters-anti-cv
 !
@@ -738,6 +738,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||carefulbasket.com^
 ||carefulcoffee.info^
 ||carefulcoffee.org^
+||carefulorchid.com^
 ||carefulpearl.com^
 ||carefultiger.com^
 ||carefulwater.com^
@@ -771,6 +772,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||certainwing.com^
 ||c.fakt.pl^
 ||chainstayornerypsstgeez.com^
+||chalkstudio.quest^
 ||changedadroitharassment.com^
 ||charmedbook.com^
 ||charmedoyster.com^
@@ -816,6 +818,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||colourpike.com^
 ||comannualrallybran.com^
 ||cometaster.com^
+||cometbamboo.com^
 ||concretehawk.com^
 ||conevastly.com^
 ||contentyet.com^
@@ -983,6 +986,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||fairpiano.com^
 ||falconcave.com^
 ||falcondrizzle.mobi^
+||famousazalea.com^
 ||famousrabbit.com^
 ||fancyaster.mobi^
 ||fancybagel.org^
@@ -1062,6 +1066,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||gloriousalder.com^
 ||gloriousberry.info^
 ||gloriousberry.pro^
+||gloriouscarpet.com^
 ||gloriousdenim.pro^
 ||glowinghoney.mobi^
 ||glowingstream.com^
@@ -1183,6 +1188,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||lacklong.com^
 ||lakeacorn.mobi^
 ||lakeacorn.pro^
+||lakemoss.info^
 ||larklilac.com^
 ||larkocean.com^
 ||larkthunder.me^
@@ -1246,6 +1252,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||lovingmetal.com^
 ||lovingplant.biz^
 ||lovingwave.biz^
+||luckycactus.pro^
 ||madoverpricey.com^
 ||magicalanswer.com^
 ||magicalblouse.com^
@@ -1355,6 +1362,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||palespork.com^
 ||pandastorm.info^
 ||paradefast.com^
+||parrotclover.com^
 ||parrotflame.com^
 ||parrotforest.biz^
 ||parrotforest.info^
@@ -1518,6 +1526,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||shinyalto.mobi^
 ||shinyalto.pro^
 ||shinybanjo.pro^
+||shinybead.info^
 ||shinybloom.me^
 ||shinybook.mobi^
 ||shinysail.com^
@@ -1575,6 +1584,8 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||spaceaster.com^
 ||sparkbeach.me^
 ||specialbeanie.com^
+||specialflame.me^
+||specialflame.mobi^
 ||specialkayak.com^
 ||specialllama.com^
 ||speleologic.com^
@@ -1613,6 +1624,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||strongpasta.com^
 ||suburbantipi.com^
 ||suddenlyany.com^
+||sunnybasil.info^
 ||sunnybutton.me^
 ||sunnylinen.biz^
 ||sunnylinen.mobi^
@@ -1659,12 +1671,14 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||touchywires.com^
 ||tousleoutbid.com^
 ||towardmould.com^
+||tracksunrise.com^
 ||trailpark.biz^
 ||trailwind.biz^
 ||trailwind.info^
 ||trailwind.me^
 ||trailwind.pro^
 ||translationwell.com^
+||treasurealerts.com^
 ||tribegadzooks.com^
 ||trivialblowgun.com^
 ||tulipaspen.com^
@@ -1681,6 +1695,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||ughlongedge.com^
 ||ughmouldhusky.com^
 ||ughoncenot.com^
+||uncommonpantry.com^
 ||uncoverpilot.com^
 ||undermeh.com^
 ||unfortunatelyafter.com^
@@ -1703,6 +1718,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||uprightfondly.com^
 ||upwardlywell.com^
 ||usefulblock.com^
+||usefulorchid.com^
 ||usefulotter.com^
 ||usefulscarf.com^
 ||usefulstar.com^
@@ -1727,6 +1743,8 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||walrustrail.com^
 ||walrusviolet.com^
 ||warmbird.mobi^
+||warmflag.me^
+||warmflag.pro^
 ||warmlyanti.com^
 ||warmrobin.com^
 ||waterfallalder.com^
@@ -1748,6 +1766,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||whichfreely.com^
 ||whichtruly.com^
 ||whichunless.com^
+||whiteningdream.com^
 ||whoboring.com^
 ||whoeverbeyond.com^
 ||whoeverfestival.com^
