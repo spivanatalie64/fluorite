@@ -19,7 +19,7 @@
 # build-unified workflow lints this).
 #
 Name:           Fluorite_Chromium_Browser
-Version:        150.0.7871.290
+Version:        158.0.8127.125
 Release:        0
 Summary:        Fluorite -- Chromium LTS browser (portable tarball build)
 License:        BSD-3-Clause AND LGPL-2.1-or-later
@@ -59,9 +59,10 @@ differences are runtime settings, not build variants.
 # Apply the unified patch stack (same list the GitHub builds use).
 mkdir -p %{_builddir}/fpatches
 tar -xzf %{SOURCE1} -C %{_builddir}/fpatches
-while read -r P; do
+while IFS= read -r P || [ -n "$P" ]; do
+  P=$(printf '%s' "$P" | tr -d '\r')
   case "$P" in *.patch) ;; *) continue;; esac
-  patch -p1 --forward --ignore-whitespace < "%{_builddir}/fpatches/$P"
+  sed 's/\r$//' "%{_builddir}/fpatches/$P" | patch -p1 --forward --ignore-whitespace
 done < %{_builddir}/fpatches/cromite_patches_list.txt
 
 %build
