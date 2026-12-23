@@ -1,0 +1,1 @@
+Fixes #5. Dry-run patch path now $GITHUB_WORKSPACE/build/patches/$P; skip comments/blank/non-patch in both loops; strip CR; issue body links run summary/logs. Verified with actionlint + loop simulation.
