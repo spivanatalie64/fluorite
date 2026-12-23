@@ -17,7 +17,7 @@
 # Arch target. In the GitHub repo it is kept in obs/ for tidiness;
 # when submitting via osc, place it at the package root.
 pkgname=fluorite-chromium-browser
-pkgver=150.0.7871.290
+pkgver=158.0.8127.125
 pkgrel=1
 pkgdesc="Fluorite -- Chromium LTS browser (portable tarball build)"
 arch=('x86_64' 'aarch64')
