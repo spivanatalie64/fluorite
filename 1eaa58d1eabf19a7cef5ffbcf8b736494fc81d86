@@ -1,0 +1,1 @@
+Fixes #7. Root cause: GitHub-hosted runner disk exhaustion ('No space left on device' in all failed images job annotations); GHCR showed build-deps pushed but chromium image never pushed. Added disk cleanup step to images and build jobs; corrected prepare-build.sh fetch refspec to refs/tags. Verified actionlint.
