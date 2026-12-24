@@ -2,7 +2,7 @@ name: Check git apply
 permissions:
 #  actions: none
 #  checks: none
-#  contents: write
+   contents: write
 #  deployments: none
 #  issues: none
 #  packages: none
@@ -78,7 +78,7 @@ jobs:
           echo "VERSION=$VERSION" >> $GITHUB_ENV
 
       - name: Cache chromium sources
-        uses: actions/cache@v3
+        uses: actions/cache@v4
         with:
           path: chromium-src
           key: chrsource-${{ env.VERSION }}
@@ -141,7 +141,7 @@ jobs:
         uses: peter-evans/create-pull-request@c5a7806660adbe173f04e3e038b0ccdcd758773c #v6.1.0
         if: env.CHANGES == '1'
         with:
-          token: ${{ secrets.CROMITE_PULLS }}
+          token: ${{ secrets.CROMITE_PULLS || secrets.GITHUB_TOKEN }}
           path: cromite
           base: ${{ env.BRANCH }}
           #push-to-fork: spivanatalie64/fluorite
