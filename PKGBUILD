@@ -34,10 +34,13 @@ sha256sums=('SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP')
 
 prepare() {
   cd "chromium-$pkgver"
-  while read -r P; do
-    case "$P" in *.patch) ;; *) continue;; esac
-    patch -p1 --forward --ignore-whitespace < "$srcdir/../fpatches/$P" || return 1
-  done < "$srcdir/cromite_patches_list.txt" 2>/dev/null || true
+  mkdir -p "$srcdir/fpatches"
+  tar -xzf "$srcdir/fluorite-patches.tar.gz" -C "$srcdir/fpatches"
+  while IFS= read -r P || [ -n "$P" ]; do
+    P=$(printf '%s' "$P" | tr -d '\r')
+    case "$P" in *.patch) ;; *) continue ;; esac
+    sed 's/\r$//' "$srcdir/fpatches/$P" | patch -p1 --forward --ignore-whitespace || return 1
+  done < "$srcdir/fpatches/cromite_patches_list.txt"
 }
 
 build() {
