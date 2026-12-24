@@ -29,7 +29,7 @@ CHR_SOURCE=https://chromium.googlesource.com/chromium/src.git
 git init
 git remote add origin $CHR_SOURCE
 
-git fetch --depth 2 $CHR_SOURCE +refs/tags/$VERSION:chromium_$VERSION
+git fetch --depth 2 $CHR_SOURCE +refs/tags/$VERSION:refs/tags/$VERSION
 git checkout $VERSION
 VERSION_SHA=$( git show-ref -s $VERSION | head -n1 )
 

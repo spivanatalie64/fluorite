@@ -73,6 +73,18 @@ jobs:
       osltag: ${{ steps.cfg.outputs.osltag }}
     timeout-minutes: 350
     steps:
+      # A Chromium checkout + image layers exceed the default hosted-runner free
+      # space; reclaim the preinstalled toolchains we do not use here.
+      - name: Free runner disk space
+        run: |
+          sudo swapoff -a 2>/dev/null || true
+          sudo rm -f /swapfile 2>/dev/null || true
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc \
+            /opt/hostedtoolcache/CodeQL /usr/local/share/boost /usr/lib/jvm
+          sudo apt-get clean
+          docker image prune -af 2>/dev/null || true
+          df -h /
+
       - name: Checkout
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
@@ -195,6 +207,16 @@ jobs:
       fail-fast: false
       matrix: ${{ fromJSON(needs.matrix.outputs.targets) }}
     steps:
+      - name: Free runner disk space
+        run: |
+          sudo swapoff -a 2>/dev/null || true
+          sudo rm -f /swapfile 2>/dev/null || true
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc \
+            /opt/hostedtoolcache/CodeQL /usr/local/share/boost /usr/lib/jvm
+          sudo apt-get clean
+          docker image prune -af 2>/dev/null || true
+          df -h /
+
       - name: Login to GHCR
         run: echo "${{ secrets.GITHUB_TOKEN }}" | docker login $IMAGE_REGISTRY -u ${{ github.actor }} --password-stdin
 
