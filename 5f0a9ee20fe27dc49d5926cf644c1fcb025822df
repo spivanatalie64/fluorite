@@ -1,0 +1,1 @@
+Fixes #4. Moved BT: runner.temp/bt from job-level env (invalid context) to Install APK step env. Verified with actionlint.

@@ -1,0 +1,1 @@
+Fixes #6. check-git-apply and update-patches-doc use secrets.CROMITE_PULLS || secrets.GITHUB_TOKEN, grant contents: write; actions/cache bumped v3->v4. Verified with actionlint.

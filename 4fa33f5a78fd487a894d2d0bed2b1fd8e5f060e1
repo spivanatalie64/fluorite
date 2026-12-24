@@ -1,0 +1,1 @@
+Fixes #9. PKGBUILD prepare() now extracts fluorite-patches.tar.gz and reads list from it without swallowing errors; both PKGBUILD and RPM spec strip CRLF from list entries and patch content. Verified 331 entries/0 missing files + bash -n.

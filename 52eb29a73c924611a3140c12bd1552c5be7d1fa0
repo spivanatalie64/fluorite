@@ -1,0 +1,1 @@
+Fixes #8. Aligned PKGBUILD pkgver, spec Version, root RELEASE, and package-tarball example to 158.0.8127.125 matching build/RELEASE.
