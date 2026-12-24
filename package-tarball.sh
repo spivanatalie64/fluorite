@@ -11,7 +11,7 @@
 # Usage:
 #   package-tarball.sh <chromium-out-dir> <version> <commit> <arch> <dest-dir>
 # Example:
-#   package-tarball.sh out/lin64 150.0.7871.290 abc1234 x86_64 ./dist
+#   package-tarball.sh out/lin64 158.0.8127.125 abc1234 x86_64 ./dist
 #
 # Output (release naming rule, 2026-12-11):
 #   fluorite-<version>-<commit>-linux-<arch>.tar.xz
