@@ -39,7 +39,7 @@ jobs:
       tag: ${{ steps.tag.outputs.tag }}
       run_id: ${{ steps.pick.outputs.run_id }}
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - id: pick
         env:
@@ -53,7 +53,7 @@ jobs:
           [[ -n "$RID" ]] || { echo "::error::no build run found"; exit 1; }
           echo "run_id=$RID" >> $GITHUB_OUTPUT
 
-      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           run-id: ${{ steps.pick.outputs.run_id }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
@@ -77,7 +77,7 @@ jobs:
           ls -la
 
       - name: Attest build provenance
-        uses: actions/attest-build-provenance@92c65d2898f1f53cfdc910b962cecff86e7f8fcc
+        uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2
         with:
           subject-path: out/*.apk
 

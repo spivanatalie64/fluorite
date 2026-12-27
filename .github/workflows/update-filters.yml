@@ -17,7 +17,7 @@ jobs:
       # Checkout main branch
       # -------------------------------
       - name: Checkout main branch
-        uses: actions/checkout@v2
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: 'spivanatalie64/fluorite'
           path: main
@@ -27,7 +27,7 @@ jobs:
       # Checkout pages branch
       # -------------------------------
       - name: Checkout pages branch
-        uses: actions/checkout@v2
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: 'spivanatalie64/fluorite'
           ref: pages
